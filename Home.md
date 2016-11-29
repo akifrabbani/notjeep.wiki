@@ -12,14 +12,14 @@ A: An open-source smart car system for your car.
 Q: Why bother building one? You are not even building autopilot.<br/>
 A: That is not our focus. We plan to improve people how they use car in daily life. Autopilots are not easy to be build. Our target is to build an easy system.
 
-Q: What it can do?
+Q: What it can do?<br/>
 A: Well, for now nothing. We target to build a working system ASAP.
 
-Q: What language you will use?
+Q: What language you will use?<br/>
 A: Node.
 
-Q: When I can see my cars fly?
+Q: When I can see my cars fly?<br/>
 A: Not in the mean time.
 
-Q: Will it work on Jeep?
+Q: Will it work on Jeep?<br/>
 A: I donno, maybe not.
